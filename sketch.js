@@ -1,19 +1,19 @@
 const r = require("raylib");
 
-function setup() {
+const setup = function () {
 
-}
+};
 
-function update() { }
+const update = function () { };
 
-function draw() { }
+const draw = function () { };
 
-function running() {
+const running = function () {
   return !r.WindowShouldClose();
-}
-function teardown() {
+};
+const teardown = function () {
   r.CloseWindow();
-}
+};
 
 module.exports = {
   running,
