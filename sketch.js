@@ -1,17 +1,31 @@
 const r = require("raylib");
 
-const setup = function () {
+const setup = () => {
+  const screen = {
+    width: 800,
+    height: 500,
+    fps: 50,
+  };
 
+  r.SetTraceLogLevel(r.LOG_NONE);
+  r.InitWindow(screen.width, screen.height, "Word Scramble Game");
+  r.SetTargetFPS(screen.fps);
+
+  return { screen };
 };
 
-const update = function () { };
+const update = (world) => {};
 
-const draw = function () { };
+const draw = (world) => {
+  r.BeginDrawing();
+  r.ClearBackground(r.BLACK);
+  r.EndDrawing();
+};
 
-const running = function () {
+const running = () => {
   return !r.WindowShouldClose();
 };
-const teardown = function () {
+const teardown = () => {
   r.CloseWindow();
 };
 
